@@ -13,6 +13,17 @@ which does not exist in equilibrium.
 
 ![Fig. 12 — trajectories in the (R, φ) plane](figures/fig12_polar.png)
 
+The approach (Ginzburg–Landau dynamics of the average order parameter coupled
+to the equal-time correlations of its fluctuations) follows the one used in
+
+* F. Grandi and M. Eckstein, *Fluctuation control of nonthermal orbital order*,
+  [Phys. Rev. B 103, 245117 (2021)](https://doi.org/10.1103/PhysRevB.103.245117)
+  · [arXiv:2103.10876](https://arxiv.org/abs/2103.10876)
+* F. Grandi, A. Picano, R. Thomale, D. M. Kennes and M. Eckstein,
+  *Nonthermal order by disorder*,
+  [Newton 1, 100169 (2025)](https://doi.org/10.1016/j.newton.2025.100169)
+  · [arXiv:2412.02616](https://arxiv.org/abs/2412.02616)
+
 ## Model
 
 Landau potential with a Z₂×Z₂×Z₂ symmetry (Eqs. A1–A3)
